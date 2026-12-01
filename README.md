@@ -1,4 +1,4 @@
-# Xiongmai uc-httpd — Unauthenticated Integer Underflow and Remote Denial of Service
+# Xiongmai uc-httpd — Unauthenticated Integer Underflow and Remote Denial of Service (this works on basically all xiongmai firmware) 
 
 ## Vulnerability Overview
 
